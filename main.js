@@ -1,5 +1,5 @@
 // Page behaviour: language, project cards, project sheet, articles. The drawn office plugs in through `Site`.
-const Site={lang:"zh",onLang:null,onRing:null,onShift:null};
+const Site={lang:"zh",onLang:null,onRing:null,onShift:null,more:[]};
 {
 const $=s=>document.querySelector(s),L=(en,zh)=>Site.lang==="zh"?zh:en,{min,max}=Math;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
@@ -40,10 +40,10 @@ function speak(l){
   $("#facts").innerHTML=FACTS[l].map(f=>`<div><dt>${f[0]}</dt><dd>${f[1]}</dd></div>`).join("");
   $("#ways").innerHTML=WAYS.map(([n,v,u])=>`<li><b>${n[l]}</b>${u?`<a href="${u}">${v}</a>`:`<span>${v}</span>`}</li>`).join("");
   $("#trios").innerHTML=TRIOS.map(t=>`<div class="trio"><h3>${esc(t[l][0])}</h3><div>${t[l][1].map(([a,b])=>`<section><h4>${esc(a)}</h4><p>${esc(b)}</p></section>`).join("")}</div></div>`).join("");
-  list();posts();Site.onRing?.();Site.onLang?.();if(current)open(current,true);
+  list();posts();Site.onRing?.();Site.onLang?.();Site.more.forEach(f=>f());if(current)open(current,true);
 }
 // Language switch: the old words dissolve, then the new ones are wiped in while the stars brighten.
-const WORDS="nav a,h1,h2,h3,.role,.lead,.nums li,.acts>*,.tools>*,.sub,.card .org,.card .tags,.card .line,.more,#posts p,.count li,dt,dd,.trio h4,.trio p,#ways b,footer a";
+const WORDS="nav a,h1,h2,h3,.role,.lead,.nums li,.acts>*,.tools>*,.sub,.card .org,.card .tags,.card .line,.more,#posts p,.count li,dt,dd,.names b,.place h3,.place p,.trio h4,.trio p,#ways b,footer a";
 const onScreen=()=>[...document.querySelectorAll(WORDS)].map(e=>({e,r:e.getBoundingClientRect()})).filter(({r})=>r.width&&r.bottom>0&&r.top<innerHeight);
 let turn=0,want="zh";
 async function change(l){

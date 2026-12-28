@@ -15,4 +15,4 @@ function more(){while(next<c.currentTime+1.2){bar(c,out,next,i++);next+=BAR}}
 function play(){try{c??=new(window.AudioContext||window.webkitAudioContext)()}catch{return false}c.resume();out=c.createGain();out.gain.setValueAtTime(0,c.currentTime);out.gain.linearRampToValueAtTime(.8,c.currentTime+.6);out.connect(c.destination);hiss=crackle(c,out);hiss.start();next=c.currentTime+.7;i=0;more();timer=setInterval(more,300);return on=true}
 function stop(){on=false;clearInterval(timer);if(!c)return;const g=out,h=hiss;g.gain.cancelScheduledValues(c.currentTime);g.gain.setTargetAtTime(0,c.currentTime,.12);setTimeout(()=>{h.stop();g.disconnect();if(!on)c.suspend()},700)}
 document.addEventListener("visibilitychange",()=>{if(c&&on)document.hidden?c.suspend():c.resume()});
-return{play,stop,get on(){return on},bar,crackle,BAR}})();
+return{play,stop,get on(){return on},bar,crackle,BAR,BEAT,BARS,hz}})();

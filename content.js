@@ -121,3 +121,20 @@ const SCRAPS=[
  {what:"koala",seed:83,x:-3.02,y:-.12,w:.52,h:.52,r:.14,paper:"pink",fix:[]},
  {what:"note",seed:19,x:1.72,y:-1.2,w:.52,h:.52,r:-.16,paper:"yellow",fix:[]}];
 const THREADS=[[["india"],["b2b"],.34],[["b2b"],["pin"],.30],[["data"],["robot",1],.34]];
+
+// Places in "Footprints", one star each: [name, title, country]. Title and country may be left out. imgs: file names in photos/.
+const PLACES=[
+ {zh:["南京","金陵城下 金秋时节"],en:["Nanjing","Below the walls of old Jinling, in golden autumn"],imgs:["trip-nanjing-1.jpg","trip-nanjing-2.jpg","trip-nanjing-3.jpg","trip-nanjing-4.jpg"]},
+ {zh:["梧州"],en:["Wuzhou"],imgs:["trip-wuzhou-1.jpg","trip-wuzhou-2.jpg","trip-wuzhou-3.jpg"]},
+ {zh:["昆明","春和景明的具体"],en:["Kunming","What a bright, gentle spring really looks like"],imgs:["trip-kunming-1.jpg","trip-kunming-2.jpg","trip-kunming-3.jpg"]},
+ {zh:["大理","等到天边的星星亮"],en:["Dali","Waiting for the stars to light the edge of the sky"],imgs:["trip-dali-1.jpg","trip-dali-2.jpg","trip-dali-3.jpg","trip-dali-4.jpg"]},
+ {zh:["上海","不辞青山 繁华似锦"],en:["Shanghai","Never leaving the green hills, with the city in full bloom"],imgs:["trip-shanghai-1.jpg","trip-shanghai-2.jpg"]},
+ {zh:["哈尔滨","第一个有雪的冬夜"],en:["Harbin","The first winter night with snow"],imgs:["trip-harbin-1.jpg","trip-harbin-2.jpg","trip-harbin-3.jpg"]},
+ {zh:["潮州","纪念不是记得 是心偷偷在下雪"],en:["Chaozhou","To cherish is not to remember. It is snow falling quietly in the heart"],imgs:["trip-chaozhou-1.jpg","trip-chaozhou-2.jpg","trip-chaozhou-3.jpg"]},
+ {zh:["成都","成都的街头走一走"],en:["Chengdu","A walk through the streets of Chengdu"],imgs:["trip-chengdu-1.jpg","trip-chengdu-2.jpg","trip-chengdu-3.jpg"]},
+ {zh:["景德镇","天青色等烟雨"],en:["Jingdezhen","Sky blue, waiting for the misty rain"],imgs:["trip-jingdezhen-1.jpg","trip-jingdezhen-2.jpg","trip-jingdezhen-3.jpg"]},
+ {zh:["北京","你任何为人称道的美丽"],en:["Beijing","Every beauty that others praise in you"],imgs:["trip-beijing-1.jpg","trip-beijing-2.jpg","trip-beijing-3.jpg","trip-beijing-4.jpg"]},
+ {zh:["香港","这次季候风"],en:["Hong Kong","This time, the monsoon"],imgs:["trip-hongkong-1.jpg","trip-hongkong-2.jpg"]},
+ {zh:["吉隆坡","","马来西亚"],en:["Kuala Lumpur","","Malaysia"],imgs:["trip-kualalumpur-1.jpg","trip-kualalumpur-2.jpg","trip-kualalumpur-3.jpg"]},
+ {zh:["亚庇","","马来西亚"],en:["Kota Kinabalu","","Malaysia"],imgs:["trip-kotakinabalu-1.jpg","trip-kotakinabalu-2.jpg","trip-kotakinabalu-3.jpg","trip-kotakinabalu-4.jpg"]},
+ {zh:["贵阳"],en:["Guiyang"],imgs:["trip-guiyang-1.jpg","trip-guiyang-2.jpg","trip-guiyang-3.jpg"]}];
