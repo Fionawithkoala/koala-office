@@ -139,7 +139,12 @@ const PLACES=[
  {zh:["亚庇","","马来西亚"],en:["Kota Kinabalu","","Malaysia"],imgs:["trip-kotakinabalu-1.jpg","trip-kotakinabalu-2.jpg","trip-kotakinabalu-3.jpg","trip-kotakinabalu-4.jpg"]},
  {zh:["贵阳"],en:["Guiyang"],imgs:["trip-guiyang-1.jpg","trip-guiyang-2.jpg","trip-guiyang-3.jpg"]}];
 
-// Performances, shown on the staff that flows out of the piano (section "Piano Memory"), in order of date. Nothing is shown while the list is empty.
-// date: "2025-05-20", or "2025-05" or "2025" when the day is not known. time may be left out. zh/en: [name of the show, place], also optional. imgs: file names in photos/.
-// Example: {date:"2025-05-20",time:"19:30",zh:["演出名称","地点"],en:["Name of the show","Place"],imgs:["show-1.jpg","show-2.jpg"]},
-const SHOWS=[];
+// Performances, shown on the staff that flows out of the piano (section "Piano Memory"), in order of date; those without a date come last, in the order written here.
+// date: "2025-05-20", "2025-05" or "2025", as far as it is known. time: "19:30". zh/en: [name of the show, what was played or where]. All of these may be left out. imgs: file names in photos/.
+const SHOWS=[
+ {date:"2024-09",zh:["较场尾演出","A Thousand Years"],en:["Jiaochangwei show","A Thousand Years"],imgs:["show-jiaochangwei-1.jpg","show-jiaochangwei-2.jpg"]},
+ {date:"2024-10",zh:["《泪桥》演出"],en:["Bridge of Tears (泪桥)"],imgs:["show-leiqiao-1.jpg","show-leiqiao-2.jpg","show-leiqiao-3.jpg"]},
+ {date:"2024-12",zh:["新年晚会","郑润泽《瞬》"],en:["New Year gala","A Moment (瞬), by Zheng Runze"],imgs:["show-newyear-1.jpg","show-newyear-2.jpg","show-newyear-3.jpg"]},
+ {zh:["草坪音乐节"],en:["Lawn music festival"],imgs:["show-lawn-1.jpg","show-lawn-2.jpg"]},
+ {zh:["《爱的回归线》《唯一》"],en:["Tropic of Love (爱的回归线)","The Only One (唯一)"],imgs:["show-weiyi-1.jpg","show-weiyi-2.jpg","show-weiyi-3.jpg"]},
+ {zh:["《时间煮雨》"],en:["Time Boils the Rain (时间煮雨)"],imgs:["show-shijian-1.jpg","show-shijian-2.jpg","show-shijian-3.jpg"]}];
