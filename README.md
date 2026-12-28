@@ -11,6 +11,11 @@
 
 仓库是公开的话，里面的电话、邮箱、照片和工作截图任何人都能看到。
 
+## 第十三版改动
+
+- 承泰科技那段经历的照片换成工牌照 `photos/badge.jpg`。
+- `photos/linkedin-post.jpg` 不再使用，请从仓库里删掉。
+
 ## 第十二版改动
 
 - “Piano Memory”的钢琴重做成写实的音乐会三角钢琴，88 个琴键都能亮。画还是 `paint/piano*.webp` 和 `paint/peek-*.webp`。
