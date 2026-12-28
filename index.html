@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8">
+<html lang="en"><head><meta charset="utf-8">
 <title>Koala's Office</title>
 <meta name="description" content="薛小璐（Fiona）的个人作品集：项目经历、公众号文章和联系方式。Portfolio of Fiona: projects, writing and contact details.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-2 -5 36 36'%3E%3Crect x='-2' y='-5' width='36' height='36' rx='8'/%3E%3Cg fill='%23fff'%3E%3Ccircle cx='6' cy='8' r='6'/%3E%3Ccircle cx='26' cy='8' r='6'/%3E%3Cellipse cx='16' cy='14' rx='11' ry='11.5'/%3E%3C/g%3E%3Cellipse cx='16' cy='16' rx='3' ry='4.6'/%3E%3C/svg%3E">
@@ -10,7 +10,7 @@
 <a class="skip" href="#projects" data-zh="跳到项目经历">Skip to projects</a>
 <header>
   <a class="logo" href="#top"><svg viewBox="0 0 32 26" aria-hidden="true"><circle cx="6" cy="8" r="6"/><circle cx="26" cy="8" r="6"/><ellipse cx="16" cy="14" rx="11" ry="11.5"/><ellipse class="n" cx="16" cy="16" rx="3" ry="4.6"/><circle class="n" cx="10.5" cy="12.5" r="1.4"/><circle class="n" cx="21.5" cy="12.5" r="1.4"/></svg><span>Koala's Office</span></a>
-  <nav><a href="#projects" data-zh="项目">Projects</a><a href="#writing" data-zh="公众号">Writing</a><a href="#about" data-zh="关于我">About</a><a class="wide" href="#footprint" data-zh="足迹">Travel</a><a class="wide" href="#piano" data-zh="钢琴">Piano</a><a href="#contact" data-zh="联系">Contact</a></nav>
+  <nav><a href="#projects" data-zh="项目">Projects</a><a href="#writing" data-zh="公众号">Writing</a><a href="#about" data-zh="关于我">About</a><a class="wide" href="#footprint" data-zh="足迹">Footprint</a><a class="wide" href="#piano" data-zh="钢琴">Piano</a><a href="#contact" data-zh="联系">Contact</a></nav>
   <button id="lang" type="button"><span lang="zh">中</span><span lang="en">EN</span></button>
 </header>
 <main>
@@ -47,17 +47,18 @@
 </div></section>
 
 <section id="footprint" class="band"><div class="wrap">
-  <h2 data-zh="我的足迹">Footprints</h2>
+  <h2 data-zh="我的足迹">Footprint</h2>
   <p class="sub" data-zh="去过的地方，每个都是一颗星。点开看照片。">Every place I have been to is a star. Open one to see the photos.</p></div>
   <div id="space"><canvas aria-hidden="true"></canvas><ul class="names"></ul><div class="place" role="group" inert></div></div>
 </section>
 
 <section id="piano" class="band"><div class="wrap duo">
   <div><h2>Piano Memory</h2>
-  <p class="sub" data-zh="关着灯只看得见轮廓，开了灯才有颜色。琴键是真的能弹的。">With the lamp off you see only its outline. Turn it on and the colour comes in. The keys really play.</p>
+  <p class="sub" data-zh="一架黑色的三角钢琴，浮在星系里。关着灯只看得见轮廓，开了灯，琴身才从夜色里亮起来。琴键是真的能弹的。">A black grand piano, afloat in a galaxy. With the light off you see only its outline. Turn it on and the lacquer comes up out of the dark. The keys really play.</p>
   <p class="acts"><button class="btn main" type="button" data-piano data-zh="打开钢琴">Open the piano</button></p></div>
-  <button class="peek" type="button" data-piano tabindex="-1" aria-hidden="true"><img src="paint/piano-line.webp" alt="" loading="lazy"><img class="lit" src="paint/piano-lit.webp" alt="" loading="lazy"></button>
-</div></section>
+  <button class="peek" type="button" data-piano tabindex="-1" aria-hidden="true"><img src="paint/peek-off.webp" alt="" loading="lazy" width="1400" height="1240"><img class="lit" src="paint/peek-on.webp" alt="" loading="lazy" width="1400" height="1240"></button>
+</div>
+<div id="gigs" hidden><canvas aria-hidden="true"></canvas><div class="wrap"><h3></h3></div><ol class="reel" tabindex="-1"></ol><div class="wrap turn"><button type="button">←</button><button type="button">→</button></div></div></section>
 
 <section id="contact" class="band"><div class="wrap two">
   <div><h2 data-zh="联系我">Contact</h2>
@@ -70,7 +71,7 @@
 <dialog id="look"><button type="button" class="shut"></button><button type="button" data-step="-1"></button><img alt=""><button type="button" data-step="1"></button></dialog>
 <dialog id="recital" aria-labelledby="rt"><canvas id="stage"></canvas><canvas id="fx"></canvas>
   <div class="top"><h2 id="rt">Piano Memory</h2><button type="button" id="leave"></button></div>
-  <div class="foot"><div class="tools2"><button type="button" id="floor"></button><button type="button" id="tuneit"></button></div><div id="keys" role="group"></div></div>
+  <div class="foot"><p id="now" role="status"></p><div class="tools2"><button type="button" id="floor"></button><button type="button" id="tuneit" aria-expanded="false" aria-controls="pieces"></button><div id="pieces" role="group" hidden></div></div><div id="keys" role="group"></div></div>
 </dialog>
 <script src="content.js"></script>
 <script src="main.js"></script>
@@ -79,5 +80,7 @@
 <script src="foot.js"></script>
 <script src="music.js"></script>
 <script src="scene.js"></script>
+<script src="pieces.js"></script>
 <script src="piano.js"></script>
+<script src="gigs.js"></script>
 </body></html>

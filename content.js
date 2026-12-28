@@ -122,7 +122,7 @@ const SCRAPS=[
  {what:"note",seed:19,x:1.72,y:-1.2,w:.52,h:.52,r:-.16,paper:"yellow",fix:[]}];
 const THREADS=[[["india"],["b2b"],.34],[["b2b"],["pin"],.30],[["data"],["robot",1],.34]];
 
-// Places in "Footprints", one star each: [name, title, country]. Title and country may be left out. imgs: file names in photos/.
+// Places in "Footprint", one star each: [name, title, country]. Title and country may be left out. imgs: file names in photos/.
 const PLACES=[
  {zh:["南京","金陵城下 金秋时节"],en:["Nanjing","Below the walls of old Jinling, in golden autumn"],imgs:["trip-nanjing-1.jpg","trip-nanjing-2.jpg","trip-nanjing-3.jpg","trip-nanjing-4.jpg"]},
  {zh:["梧州"],en:["Wuzhou"],imgs:["trip-wuzhou-1.jpg","trip-wuzhou-2.jpg","trip-wuzhou-3.jpg"]},
@@ -138,3 +138,8 @@ const PLACES=[
  {zh:["吉隆坡","","马来西亚"],en:["Kuala Lumpur","","Malaysia"],imgs:["trip-kualalumpur-1.jpg","trip-kualalumpur-2.jpg","trip-kualalumpur-3.jpg"]},
  {zh:["亚庇","","马来西亚"],en:["Kota Kinabalu","","Malaysia"],imgs:["trip-kotakinabalu-1.jpg","trip-kotakinabalu-2.jpg","trip-kotakinabalu-3.jpg","trip-kotakinabalu-4.jpg"]},
  {zh:["贵阳"],en:["Guiyang"],imgs:["trip-guiyang-1.jpg","trip-guiyang-2.jpg","trip-guiyang-3.jpg"]}];
+
+// Performances, shown on the staff that flows out of the piano (section "Piano Memory"), in order of date. Nothing is shown while the list is empty.
+// date: "2025-05-20", or "2025-05" or "2025" when the day is not known. time may be left out. zh/en: [name of the show, place], also optional. imgs: file names in photos/.
+// Example: {date:"2025-05-20",time:"19:30",zh:["演出名称","地点"],en:["Name of the show","Place"],imgs:["show-1.jpg","show-2.jpg"]},
+const SHOWS=[];

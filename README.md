@@ -11,10 +11,24 @@
 
 仓库是公开的话，里面的电话、邮箱、照片和工作截图任何人都能看到。
 
-## 第九版新增
+## 第十版改动
 
-- “我的足迹”：`foot.js`，照片是 `photos/trip-*.jpg`。
-- “Piano Memory”：`piano.js`，画是 `paint/piano*.webp`。
+- 打开网站一律先显示英文，右上角可以切中文。
+- “Piano Memory”换成黑色三角钢琴，浮在星系里。画是 `paint/piano*.webp` 和 `paint/peek-*.webp`。
+- “弹一段”可以选曲子，乐谱在 `pieces.js`，都是版权已过期的名曲选段，另加一首为这个网站写的小曲。
+- 新增演出时间线：`gigs.js`。现在是空的，所以页面上看不到。
+- “我的足迹”的星星重新画过，英文名改成 Footprint。
+- `paint/piano-lit.webp` 不再使用，可以删掉。
+
+## 加演出照片
+
+照片放进 `photos/`，然后打开 `content.js`，找到最下面的 `SHOWS`，一场演出写一行：
+
+```
+{date:"2025-05-20",time:"19:30",zh:["演出名称","地点"],en:["Name of the show","Place"],imgs:["show-1.jpg","show-2.jpg"]},
+```
+
+页面会按日期排好，挂在从钢琴里流出来的五线谱上。不知道哪一天，可以只写 `"2025-05"` 或 `"2025"`。`time`、`zh`、`en` 可以不写。
 
 ## 改足迹
 
@@ -66,7 +80,9 @@ python3 -m http.server 8000
 | `scene.js` | 星空、办公室、看板和互动 |
 | `ring.js` | “关于我”里的月亮、星系和绕着它转的照片 |
 | `foot.js` | “我的足迹”的星系和照片 |
-| `piano.js` | Piano Memory：钢琴、灯和琴声，声音由浏览器直接合成 |
+| `piano.js` | Piano Memory：钢琴、灯光和琴声，声音由浏览器直接合成 |
+| `pieces.js` | “弹一段”的乐谱 |
+| `gigs.js` | 演出时间线，内容在 `content.js` 的 `SHOWS` |
 | `music.js` | 唱片机的音乐，为这个网站写的原创小曲，由浏览器直接演奏 |
 | `paint/` | 手绘图层 |
 | `photos/` | 照片和截图 |

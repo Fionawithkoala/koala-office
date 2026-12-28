@@ -1,5 +1,5 @@
 // Page behaviour: language, project cards, project sheet, articles. The drawn office plugs in through `Site`.
-const Site={lang:"zh",onLang:null,onRing:null,onShift:null,more:[]};
+const Site={lang:"en",onLang:null,onRing:null,onShift:null,more:[]};
 {
 const $=s=>document.querySelector(s),L=(en,zh)=>Site.lang==="zh"?zh:en,{min,max}=Math;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
@@ -45,7 +45,7 @@ function speak(l){
 // Language switch: the old words dissolve, then the new ones are wiped in while the stars brighten.
 const WORDS="nav a,h1,h2,h3,.role,.lead,.nums li,.acts>*,.tools>*,.sub,.card .org,.card .tags,.card .line,.more,#posts p,.count li,dt,dd,.names b,.place h3,.place p,.trio h4,.trio p,#ways b,footer a";
 const onScreen=()=>[...document.querySelectorAll(WORDS)].map(e=>({e,r:e.getBoundingClientRect()})).filter(({r})=>r.width&&r.bottom>0&&r.top<innerHeight);
-let turn=0,want="zh";
+let turn=0,want="en";
 async function change(l){
   const mine=++turn;want=l;$("#lang").dataset.on=l;
   if(calm||!document.body.animate){speak(l);return}
@@ -59,9 +59,9 @@ async function change(l){
     const a=e.animate([{maskPosition:"100% 0",webkitMaskPosition:"100% 0"},{maskPosition:"0 0",webkitMaskPosition:"0 0"}],{duration:min(1000,480+r.width*.8),delay:max(0,r.top)/innerHeight*360+r.left/innerWidth*100,easing:"cubic-bezier(.35,.1,.3,1)",fill:"both"});
     a.finished.catch(()=>{}).then(()=>{a.cancel();for(const k of["Image","Size","Repeat"])s["mask"+k]=s["webkitMask"+k]=""})}
 }
-$("#lang").onclick=()=>{const l=want==="en"?"zh":"en";try{localStorage.setItem("lang",l)}catch{}change(l)};
-let saved=null;try{saved=localStorage.getItem("lang")}catch{}
-want=saved==="en"||saved==="zh"?saved:/^zh/i.test(navigator.language)?"zh":"en";speak(want);addEventListener("hashchange",route);addEventListener("load",route);
+$("#lang").onclick=()=>change(want==="en"?"zh":"en");
+// Every visit starts in English, whatever the browser is set to
+want="en";speak(want);addEventListener("hashchange",route);addEventListener("load",route);
 // Mark the section being read in the menu
 const tabs=[...document.querySelectorAll("nav a")],spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)tabs.forEach(a=>a.toggleAttribute("aria-current",a.hash==="#"+e.target.id))}),{rootMargin:"-35% 0px -60%"});
 document.querySelectorAll("main>section").forEach(s=>spy.observe(s));
